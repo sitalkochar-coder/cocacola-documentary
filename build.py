@@ -28,7 +28,7 @@ def commons_image(query, index):
         r = requests.get(api, params=params, timeout=35, headers={"User-Agent":"DocumentaryBuilder/1.0 (educational project)"})
         r.raise_for_status()
         pages = r.json().get("query",{}).get("pages",{})
-        candidates = sorted(pages.values(), key=lambda p: (p.get("title","").lower().endswith((".svg",".djvu")), p.get("title","")))
+        candidates = sorted(pages.values(), key=lambda p: p.get("index", 999))
         for page in candidates:
             info = (page.get("imageinfo") or [{}])[0]
             url = info.get("thumburl") or info.get("url")
