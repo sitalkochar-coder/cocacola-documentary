@@ -1,22 +1,118 @@
 {
-  "title": "कोका-कोला: एक छोटी दुकान से दुनिया तक",
+  "title": "Coca-Cola: The Drink That Conquered the World",
   "voice": "hi-IN-MadhurNeural",
   "scenes": [
     {
-      "text": "आज दुनिया के लगभग हर कोने में एक ऐसा नाम मौजूद है, जिसे शायद किसी परिचय की ज़रूरत नहीं। कोका-कोला।",
-      "visual_query": "Coca-Cola vintage glass bottle"
+      "visual_query": "Coca-Cola glass contour bottle vintage",
+      "text": "Duniya ke kisi bhi kone mein chale jaiye. Ek laal rang, ek familiar bottle shape, aur ek naam aapko baar-baar nazar aayega: Coca-Cola. Lekin is global brand ki kahani kisi giant factory se shuru nahi hui thi. Iski shuruaat hui thi ek chhoti si pharmacy, ek pharmacist ke experiment, aur ek aise business idea se jiska future us waqt kisi ko samajh nahi aaya tha. Aaj Coca-Cola sirf ek soft drink nahi, balki advertising, popular culture, global business aur consumer psychology ki ek remarkable case study hai. Yeh kahani success ki hai, lekin saath hi mistakes, competition, controversy aur constant reinvention ki bhi hai."
     },
     {
-      "text": "लेकिन क्या आप जानते हैं कि इस मशहूर ब्रांड की शुरुआत किसी बड़ी फैक्ट्री या करोड़ों के कारोबार से नहीं हुई थी? इसकी कहानी शुरू हुई थी 1886 में, अमेरिका के अटलांटा शहर की एक छोटी-सी फार्मेसी से।",
-      "visual_query": "Atlanta Georgia historic pharmacy 1880s"
+      "visual_query": "Atlanta Georgia 1880s historic street",
+      "text": "Saal tha 1886. America ka Atlanta, Civil War ke baad dobara apni identity bana raha tha. Shehar mein naye businesses, transport links aur commercial activity badh rahi thi. Isi environment mein pharmacist John Stith Pemberton ne ek naya syrup develop kiya. Pemberton pehle bhi medicinal preparations banate rahe the. Unka naya mixture ek flavoured syrup tha, jise carbonated water ke saath serve kiya ja sakta tha. Aaj hum ise soft drink ke roop mein jaante hain, lekin us waqt soda fountains pharmacies aur drugstores ka common attraction hua karte the. Customers counter par aate, syrup choose karte, aur fizzy drink ka glass lete."
     },
     {
-      "text": "एक फार्मासिस्ट, जॉन पेम्बर्टन ने एक नया पेय तैयार किया। शुरुआत में इसे दवा की तरह प्रचारित किया गया और एक गिलास की कीमत सिर्फ पाँच सेंट थी।",
-      "visual_query": "19th century soda fountain pharmacy historical"
+      "visual_query": "Jacob's Pharmacy Atlanta Coca Cola birthplace historical",
+      "text": "Coca-Cola ki pehli serving 8 May 1886 ko Atlanta ki Jacob's Pharmacy mein hui, aisa company ki historical account batati hai. Drink ko soda fountain par serve kiya gaya. Shuruaat mein ise ek glass ke hisaab se becha jaata tha, aur commonly quoted original price five cents thi. Pemberton ke liye yeh ek naya product tha, lekin unke paas ise national brand banane ke liye na distribution network tha, na massive advertising budget, na hi aaj jaisa manufacturing system. Product ki early sales limited thi. Phir bhi, ek chhote local experiment ne ek aise business ki foundation rakhi jo agle kai decades mein duniya bhar mein phailne wala tha."
     },
     {
-      "text": "उस वक्त शायद किसी ने नहीं सोचा होगा कि यह छोटा-सा प्रयोग एक दिन दुनिया के सबसे पहचाने जाने वाले ब्रांडों में शामिल हो जाएगा। तो आखिर कोका-कोला ने यह सफर कैसे तय किया? और कैसे एक साधारण पेय पूरी दुनिया की संस्कृति का हिस्सा बन गया?",
-      "visual_query": "vintage soft drink advertising posters 20th century"
+      "visual_query": "John Stith Pemberton portrait",
+      "text": "John Pemberton ki personal story bhi seedhi nahi thi. Woh ek pharmacist the, businessman bhi, aur apne experiments ke zariye naye products banane ki koshish karte the. Unki life mein financial pressure aur health problems bhi thi. Coca-Cola ka original formula aaj ke version se alag tha aur usmein coca leaf aur kola nut se jude ingredients ka historical connection tha. Isliye naam mein do baar C ka istemal hua. Lekin ek important baat samajhna zaroori hai: original drink ki exact recipe aur uske ingredients ke proportions company ke trade secret ka hissa rahe. Is early phase mein brand ka future abhi uncertain tha."
+    },
+    {
+      "visual_query": "Frank Mason Robinson Coca Cola logo Spencerian script",
+      "text": "Coca-Cola naam suggest karne ka credit Pemberton ke bookkeeper Frank Mason Robinson ko diya jaata hai. Robinson ne socha ki do C letters advertising mein visually achhe lagenge. Unhone hi woh flowing Spencerian script style mein naam likha, jo aage chal kar duniya ke sabse recognisable logos mein se ek bana. Is detail ka business lesson simple hai: product important hota hai, lekin uski identity bhi utni hi powerful ho sakti hai. Naam yaad rehna chahiye, dekhte hi pehchaan aani chahiye, aur har advertisement mein ek consistent visual impression create hona chahiye. Coca-Cola ne yeh lesson bahut early stage par seekh liya tha."
+    },
+    {
+      "visual_query": "1880s Coca Cola newspaper advertisement",
+      "text": "Early marketing mein Coca-Cola ko ek refreshing drink ke saath health aur energy se judi language mein promote kiya gaya. Nineteenth century America mein tonics aur patent medicines ka market kaafi active tha. Products ko vitality, relief aur well-being jaise claims ke saath advertise karna common tha. Aaj ke standards se dekhein toh us period ki advertising language kaafi different thi. Modern consumer protection rules aur scientific evidence ke expectations tab jaise nahi the. Coca-Cola ki growth samajhne ke liye us era ka context samajhna zaroori hai: brand ko sirf taste bechna nahi tha, use logon ki daily habits mein jagah banani thi."
+    },
+    {
+      "visual_query": "Asa Griggs Candler portrait Coca Cola",
+      "text": "Coca-Cola ki story mein agla bada character tha Asa Griggs Candler. Candler ek businessman aur marketer the. Unhone Pemberton ke interests se Coca-Cola ke rights acquire karne ki process mein central role play kiya, aur dheere-dheere business par control establish kiya. 1890s tak Candler ne product ko ek local soda fountain curiosity se zyada bada opportunity maana. Unka focus tha distribution, advertising aur brand recognition. Pemberton ne drink develop kiya tha, lekin Candler ne usse scale karne ka commercial system banaya. Yeh difference bahut important hai: invention aur business-building aksar do alag skills hote hain."
+    },
+    {
+      "visual_query": "Coca Cola early coupon 1890s advertisement",
+      "text": "Candler ke marketing approach mein free sampling coupons ka use ek famous example hai. Potential customers ko ek complimentary glass try karne ka mauka diya jaata tha. Jab kisi product ko log pehli baar taste karte hain, toh trial unki hesitation kam kar sakta hai. Saath hi, newspaper ads, signs, calendars, clocks aur shop displays ke zariye Coca-Cola ka naam public spaces mein dikhne laga. Brand har jagah ek hi tarah se present hone laga. Yeh modern marketing ke kuch basic principles ka early version tha: awareness build karo, product try karwao, phir repeat purchase ki habit create karo."
+    },
+    {
+      "visual_query": "Coca Cola bottling 1890s Hutchinson bottle",
+      "text": "Shuruaat mein Coca-Cola ka major experience soda fountain par tha. Lekin agar product ko sirf local counters tak seemit rakha jaata, toh growth ki ek natural limit hoti. Bottling ne is limitation ko todne ka raasta diya. 1890s mein independent bottlers ke saath agreements hone lage, jisse drink ko pharmacies aur soda fountains ke bahar bhi becha ja sakta tha. Bottling business ek simple idea nahi tha: bottles, caps, syrup supply, quality control aur transport sab coordinate karna padta tha. Phir bhi, isi system ne Coca-Cola ko ek city se doosri city tak pahunchane ki possibility di."
+    },
+    {
+      "visual_query": "Coca Cola early glass bottle Hutchinson 1890s",
+      "text": "Bottle ke saath ek nayi challenge bhi aayi. Agar har manufacturer alag bottle use kare, toh customer ko asli product pehchanna mushkil ho sakta hai. Copycat drinks aur confusing packaging ek growing brand ke liye problem ban sakte the. Coca-Cola ko ek aisi bottle chahiye thi jo shelf par aur haath mein distinctive lage. Is problem ka solution turant nahi mila. Pehle kai bottle designs use hue. Lekin brand identity ke liye packaging ka importance company ko samajh aa chuka tha. Aage chal kar bottle ka shape Coca-Cola ki identity ka utna hi important hissa banne wala tha jitna uska naam."
+    },
+    {
+      "visual_query": "Coca Cola contour bottle 1915 Root Glass Company",
+      "text": "1915 mein bottlers ne ek distinctive bottle design ke liye competition support kiya. Indiana ki Root Glass Company se judi design team ne ek contoured bottle develop ki. Is bottle ko aisa banana tha ki andhere mein bhi touch se pehchana ja sake, aur tootne par bhi uski identity clear rahe. Design ki inspiration ke baare mein popular stories milti hain, lekin exact inspiration ko lekar accounts alag-alag hain. Jo baat clear hai, woh yeh ki contour bottle ne Coca-Cola ko ek physical identity di. Bottle sirf container nahi rahi; woh brand ka symbol ban gayi."
+    },
+    {
+      "visual_query": "Coca Cola bottling plant vintage 1920s",
+      "text": "Bottling network badhne ke saath Coca-Cola ka business ek complex system ban gaya. Company concentrate ya syrup supply karti thi, aur local bottling partners usse carbonated water ke saath prepare karke bottles distribute karte the. Is model ne local entrepreneurs ko business ka hissa banaya, aur company ko har market mein khud factories chalane ki zaroorat kam hui. Lekin isi wajah se coordination aur quality consistency bhi critical thi. Har jagah taste aur experience similar hona chahiye tha. Global brands ke liye standardisation aur local execution ka balance aaj bhi ek major management challenge hai."
+    },
+    {
+      "visual_query": "Coca Cola 1920s advertising poster",
+      "text": "Twentieth century ke shuruati decades mein advertising ka scale badhne laga. Coca-Cola ne print ads, outdoor signs, calendars aur retail displays ka use kiya. Brand ka red-and-white visual language gradually stronger hua. Company ne sirf thirst ka solution nahi becha; usne refreshment, optimism aur social moments ke saath apni image jodi. Advertising mein product ko ek lifestyle ke saath connect karna powerful strategy hoti hai. Jab customer drink kharidta hai, toh kabhi-kabhi woh sirf flavour nahi, balki us brand se judi feeling bhi choose karta hai. Coca-Cola ne is emotional connection ko consistently develop kiya."
+    },
+    {
+      "visual_query": "Coca Cola Santa Claus Haddon Sundblom 1930s advertisement",
+      "text": "Coca-Cola aur Santa Claus ki association popular culture ka famous example hai. 1930s mein artist Haddon Sundblom ne company ke Christmas advertisements ke liye Santa ki illustrations banayi. Lekin yeh kehna galat hoga ki Coca-Cola ne Santa Claus ko invent kiya. Santa ki red clothing aur modern friendly image ke elements pehle se exist karte the. Coca-Cola ke campaigns ne ek warm, cheerful version ko millions of viewers ke saamne repeatedly present kiya. Isse brand ka Christmas imagery ke saath strong connection bana. Yeh ek lesson hai ki advertising kabhi-kabhi existing cultural symbols ko amplify karke unhe aur memorable bana deti hai."
+    },
+    {
+      "visual_query": "Coca Cola World War II soldiers vintage advertisement",
+      "text": "Second World War ke dauraan Coca-Cola ne apne business ko American identity aur overseas military experience ke saath connect kiya. Company leadership ne soldiers ko accessible price par Coca-Cola provide karne ka commitment promote kiya. War ke dauraan bottling facilities aur distribution arrangements kai overseas locations tak expand hue. Is expansion ne post-war period mein international presence ko strengthen karne mein madad ki. Lekin war ka business history sirf marketing success nahi tha; usmein logistics, supply constraints aur political realities bhi shamil thi. Coca-Cola ka global expansion American companies ke wider international growth ka ek example bana."
+    },
+    {
+      "visual_query": "Coca Cola postwar 1950s advertising family picnic",
+      "text": "War ke baad consumer culture tezi se badli. Cars, supermarkets, television aur mass advertising ne products ko naye tareeke se gharon tak pahunchaya. Coca-Cola ne bhi apne message ko changing lifestyles ke saath align kiya. Family meals, picnics, sports aur social gatherings mein bottle ko dikhaya gaya. Television ne brands ko moving pictures, music aur storytelling ke zariye audience tak pahunchne ka powerful medium diya. Coca-Cola ke campaigns mein memorable jingles aur positive imagery ka use hua. Ek local drink ab international consumer culture ka part ban chuka tha."
+    },
+    {
+      "visual_query": "Coca Cola 1971 Hilltop I'd Like to Buy the World a Coke advertisement",
+      "text": "1971 ka Hilltop campaign, jise aam taur par 'I'd Like to Buy the World a Coke' ke naam se yaad kiya jaata hai, Coca-Cola advertising history ka landmark moment bana. Is campaign ne drink ko sirf refreshment nahi, balki harmony, togetherness aur shared humanity ke symbol ke roop mein present kiya. Vietnam War aur social divisions ke period mein yeh message audience ke saath resonate hua. Campaign ka song baad mein popular culture ka hissa bana. Isse ek aur baat samajh aati hai: brand ka message tab powerful hota hai jab woh apne time ke emotions ko samajhkar communicate kare."
+    },
+    {
+      "visual_query": "Pepsi Coca Cola Cola Wars 1980s supermarket cans",
+      "text": "Lekin Coca-Cola ke saamne competition hamesha raha. Pepsi ek major rival ke roop mein grow kar raha tha. 1970s aur 1980s mein taste tests aur celebrity-led campaigns ke saath Cola Wars ne attention grab ki. Pepsi ne younger consumers aur pop culture ko target kiya, jabki Coca-Cola apni heritage aur broad appeal par rely karta raha. Competition ne dono companies ko marketing, pricing, distribution aur product strategy par continuously rethink karne par majboor kiya. Market leader hone ka matlab yeh nahi ki aap safe hain. Kabhi-kabhi sabse bada risk wahi hota hai jab aap apni existing success ko permanent samajhne lagte hain."
+    },
+    {
+      "visual_query": "New Coke 1985 Coca Cola can",
+      "text": "1985 mein Coca-Cola ne apne original formula ko replace karke New Coke launch ki. Company ke taste tests mein naya formula promising lag raha tha, lekin public reaction unexpectedly negative raha. Bahut se loyal customers ne original taste aur brand heritage ke saath emotional connection feel kiya. Complaints aur criticism ke baad company ne original formula ko wapas introduce kiya, jise Coca-Cola Classic kaha gaya. New Coke episode business history ka famous cautionary tale hai. Data aur research important hain, lekin consumers ke emotional attachment ko sirf blind taste test se measure nahi kiya ja sakta. Brand kabhi-kabhi product se bada meaning carry karta hai."
+    },
+    {
+      "visual_query": "Coca Cola global bottling trucks 1990s",
+      "text": "Is incident ke baad Coca-Cola ne apne core brand ki value ko aur clearly samjha. Company ne naye beverages, packaging sizes aur market strategies par kaam jaari rakha. Saath hi, bottling operations mein restructuring aur global partnerships ka role important hota gaya. Coca-Cola ka business sirf ek drink par depend nahi karta. Iske portfolio mein water, juices, sports drinks, teas, coffees aur doosre beverage categories bhi shamil hue, market ke hisaab se. Diversification ka goal hota hai changing consumer tastes aur health preferences ke beech business ko relevant rakhna."
+    },
+    {
+      "visual_query": "Coca Cola vending machine Japan city street",
+      "text": "Global expansion ka matlab sirf har country mein same advertisement chalana nahi hota. Taste preferences, income levels, regulations, climate, retail systems aur local culture har market mein alag hote hain. Coca-Cola ko local bottlers aur distributors ke saath kaam karte hue apne operations ko adapt karna pada. Kahin small returnable bottles important rahe, kahin cans aur large PET bottles. Kuch markets mein low-sugar ya no-sugar options ki demand badhi. Global brand ko ek consistent identity maintain karni hoti hai, lekin product formats aur marketing ko local realities ke hisaab se adjust bhi karna hota hai."
+    },
+    {
+      "visual_query": "Coca Cola plastic bottles recycling waste environment",
+      "text": "Coca-Cola ki success ke saath criticism aur difficult questions bhi aaye. Plastic packaging, waste collection aur recycling par company ko public scrutiny ka saamna karna pada hai. Beverage companies ke liye packaging convenience aur environmental impact ke beech balance banana ek major issue hai. Water use bhi kai communities mein concern ka subject raha hai, khaaskar un areas mein jahan water resources already stressed hain. Company ne packaging collection, recycled material aur water replenishment jaise commitments announce kiye hain, lekin independent evaluation aur actual results ko dekhna zaroori hai. Corporate promises aur measurable progress ek hi cheez nahi hote."
+    },
+    {
+      "visual_query": "Coca Cola sugar drinks health nutrition label",
+      "text": "Health ke perspective se bhi sugary soft drinks par discussion hota raha hai. Regular consumption of sugar-sweetened beverages ko excess calorie intake aur several health risks ke saath associate kiya gaya hai. Isliye consumers, health experts aur governments sugar reduction, portion sizes aur clear nutrition information par focus karte hain. Coca-Cola ne Diet Coke, Coca-Cola Zero Sugar aur smaller packaging jaise options offer kiye hain. Lekin kisi product ka low-sugar version automatically har health concern ka solution nahi hota. Consumers ke liye label padhna, serving size samajhna aur overall diet ko balance karna important hai."
+    },
+    {
+      "visual_query": "Coca Cola modern bottling factory production line",
+      "text": "Aaj Coca-Cola ka business ek complex global network hai. Ismein brand ownership, concentrate production, bottling partners, suppliers, retailers, restaurants, vending operators aur marketing teams shamil hote hain. Har bottle ke peeche raw materials, water, sweeteners, packaging, transport, refrigeration aur retail placement ki supply chain hoti hai. Consumer ko shelf par ek simple product dikhta hai, lekin us product ko reliably available rakhne ke liye thousands of operational decisions hote hain. Isi scale par consistency maintain karna ek competitive advantage hai. Brand ki value sirf logo se nahi, balki product har baar available hone ke experience se bhi banti hai."
+    },
+    {
+      "visual_query": "Coca Cola museum Atlanta World of Coca Cola",
+      "text": "Atlanta mein World of Coca-Cola jaise attractions brand ki history ko experience mein badalte hain. Visitors packaging, advertising, memorabilia aur tasting exhibits ke through company ki journey dekh sakte hain. Aise brand museums ek important point dikhate hain: companies apni history ko kaise preserve aur present karti hain. Lekin corporate storytelling ko critical perspective ke saath dekhna chahiye. Official brand history useful starting point ho sakti hai, par independent historians, public records aur environmental-health research se comparison karna bhi zaroori hai. Ek complete documentary ko success ke saath contradictions bhi dikhane chahiye."
+    },
+    {
+      "visual_query": "Coca Cola iconic red logo neon sign city night",
+      "text": "Toh Coca-Cola duniya ke sabse recognisable brands mein kaise badla? Iska ek single answer nahi hai. Ek memorable naam aur logo, early sampling, aggressive advertising, bottling partnerships, distinctive packaging, cultural storytelling aur global distribution ne milkar brand ko scale diya. Saath hi, company ne mistakes se bhi seekha, competition ka response diya, aur changing markets ke saath adapt kiya. Yeh sirf ek secret formula ki kahani nahi. Yeh decades tak repeat ki gayi business decisions ki kahani hai, jahan product, perception aur availability ek doosre ko reinforce karte rahe."
+    },
+    {
+      "visual_query": "Coca Cola vintage bottle beside modern can timeline",
+      "text": "John Pemberton ne 1886 mein ek drink banaya tha. Frank Robinson ne usse ek memorable naam aur visual identity di. Asa Candler ne marketing aur distribution ko expand kiya. Bottlers ne use naye shehron tak pahunchaya. Designers ne bottle ko distinctive banaya. Advertisers ne use culture ke saath joda. Aur generations of consumers ne us brand ko apni memories, celebrations aur daily routines mein jagah di. Is journey mein innovation bhi tha, aggressive competition bhi, public criticism bhi, aur kabhi-kabhi serious misjudgment bhi. Isi combination ne Coca-Cola ko ek simple pharmacy drink se global business icon banaya."
+    },
+    {
+      "visual_query": "Coca Cola glass bottle condensation dark cinematic background",
+      "text": "Aaj jab hum Coca-Cola ki bottle dekhte hain, toh usmein sirf ek fizzy drink nahi hota. Uske saath ek century se zyada ki marketing history, manufacturing systems, cultural associations aur business decisions jude hote hain. Lekin kisi bhi powerful brand ko samajhne ka best tareeka sirf uski advertisements dekhna nahi, balki uske impact ko bhi examine karna hai. Success ka matlab questions ka khatam ho jaana nahi hota. Coca-Cola ki kahani humein dikhati hai ki ek idea duniya badal sakta hai, lekin us idea ko responsible aur relevant banaye rakhna ek continuous challenge hai. This was the story of Coca-Cola."
     }
   ]
 }
